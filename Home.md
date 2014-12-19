@@ -7,10 +7,10 @@ Clustering algorithms:
 - CURE
 - DBSCAN
 - Hierarchical
-- HSyncNet
+- HSyncNet (bio-inspired)
 - OPTICS
-- SyncNet
-- SyncSom
+- SyncNet (bio-inspired)
+- SyncSom (bio-inspired)
 - X-Means
 
 Oscillatory and neural networks models:
@@ -22,6 +22,6 @@ Oscillatory and neural networks models:
 
 Graph coloring algorithms:
 - DSatur
-- Hysteresis
-- Sync
+- Hysteresis (bio-inspired)
+- Sync (bio-inspired)
 
