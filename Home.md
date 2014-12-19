@@ -3,7 +3,8 @@ pyclustring is a python data mining library which is focused on bio-inspired alg
 
 ### Implemented essences
 pyclustering implements data mining algorithms, models of oscillatory networks and neural networks. Each implemented essence contains example of using and demonstration of basic features.
-Clustering algorithms:
+
+**Clustering algorithms:**
 - CURE
 - DBSCAN
 - Hierarchical
@@ -13,14 +14,14 @@ Clustering algorithms:
 - SyncSom (bio-inspired)
 - X-Means
 
-Oscillatory and neural networks models:
+**Oscillatory and neural networks models:**
 - HHN (Oscillatory network based on Hodgkin-Huxley model)
 - Hysteresis Oscillatory Network
 - LEGION (Local Excitatory Global Inhibitory Oscillatory Network)
 - PCNN (Pulse-Coupled Neural Network)
 - Sync (Oscillatory network based on Kuramoto model)
 
-Graph coloring algorithms:
+**Graph coloring algorithms:**
 - DSatur
 - Hysteresis (bio-inspired)
 - Sync (bio-inspired)
