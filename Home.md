@@ -9,6 +9,7 @@ pyclustering implements data mining algorithms, models of oscillatory networks a
 - DBSCAN
 - Hierarchical
 - HSyncNet (bio-inspired)
+- K-Means
 - OPTICS
 - SyncNet (bio-inspired)
 - SyncSom (bio-inspired)
