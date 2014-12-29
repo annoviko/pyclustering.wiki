@@ -5,6 +5,7 @@ pyclustring is a python data mining library which is focused on bio-inspired alg
 pyclustering implements data mining algorithms, models of oscillatory networks and neural networks. Each implemented essence contains example of using and demonstration of basic features.
 
 **Clustering algorithms:**
+- BIRCH
 - CURE
 - DBSCAN
 - Hierarchical
