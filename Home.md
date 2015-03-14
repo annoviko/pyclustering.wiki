@@ -22,6 +22,7 @@ pyclustering implements data mining algorithms, models of oscillatory networks a
 - Hysteresis Oscillatory Network
 - LEGION (Local Excitatory Global Inhibitory Oscillatory Network)
 - PCNN (Pulse-Coupled Neural Network)
+- SOM (Self-Organized Feature Map)
 - Sync (Oscillatory network based on Kuramoto model)
 
 **Graph coloring algorithms:**
@@ -29,3 +30,6 @@ pyclustering implements data mining algorithms, models of oscillatory networks a
 - Hysteresis (bio-inspired)
 - Sync (bio-inspired)
 
+** Containers **
+- KD Tree
+- CF Tree
