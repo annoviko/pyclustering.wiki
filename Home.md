@@ -30,6 +30,6 @@ pyclustering implements data mining algorithms, models of oscillatory networks a
 - Hysteresis (bio-inspired)
 - Sync (bio-inspired)
 
-** Containers **
+**Containers:**
 - KD Tree
 - CF Tree
