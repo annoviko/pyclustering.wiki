@@ -8,13 +8,15 @@ pyclustering implements data mining algorithms, models of oscillatory networks a
 - BIRCH
 - CURE
 - DBSCAN
-- Hierarchical
-- HSyncNet (bio-inspired)
+- Agglomerative
+- HSyncNet
 - K-Means
+- K-Medians
+- K-Medoids
 - OPTICS
 - ROCK
-- SyncNet (bio-inspired)
-- SyncSom (bio-inspired)
+- SyncNet
+- SyncSom
 - X-Means
 
 **Oscillatory and neural networks models:**
@@ -27,8 +29,8 @@ pyclustering implements data mining algorithms, models of oscillatory networks a
 
 **Graph coloring algorithms:**
 - DSatur
-- Hysteresis (bio-inspired)
-- Sync (bio-inspired)
+- Hysteresis
+- Sync
 
 **Containers:**
 - KD Tree
