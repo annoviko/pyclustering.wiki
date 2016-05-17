@@ -1,5 +1,17 @@
 Unit-tests of ccore (C++ implementation of some parts of pyclustering library) based on [google test framework](https://code.google.com/p/googletest/). The ccore project can be opened via visual studio or via eclipse.
 
+**Manually by makefile:**
+Manual variant is prefereble because it is always keeps up-to-date and provide much more actions.
+Build and run unit-tests:
+```
+$ make ut
+$ make utrun
+```
+Build and run unit-tests under valgrind (memory-leakage checking):
+```
+$ make valgrind
+```
+
 **Eclipse based project:**
 
 ccore can be opened via IDE eclipse that can be imported 'File' -> 'Import' -> 'Existing Project into Workspace' -> select folder 'ccore' -> 'Finish'.
