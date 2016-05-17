@@ -5,11 +5,13 @@ Unit-tests of ccore (C++ implementation of some parts of pyclustering library) b
 Manual variant is prefereble because it is always keeps up-to-date and provide much more actions.
 Build and run unit-tests:
 ```
+$ cd pyclustering/ccore/
 $ make ut
 $ make utrun
 ```
 Build and run unit-tests under valgrind (memory-leakage checking):
 ```
+$ cd pyclustering/ccore/
 $ make valgrind
 ```
 
