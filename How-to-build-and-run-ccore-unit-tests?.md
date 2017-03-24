@@ -9,7 +9,7 @@ $ cd pyclustering/ccore/
 $ make ut
 $ make utrun
 ```
-Build and run unit-tests under valgrind (memory-leakage checking):
+To check memory-leackage (by valgrind) using unit-tests:
 ```
 $ cd pyclustering/ccore/
 $ make valgrind
