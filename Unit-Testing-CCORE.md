@@ -1,4 +1,4 @@
-Unit-tests of ccore (C++ implementation of some parts of pyclustering library) based on [google test framework](https://code.google.com/p/googletest/). The ccore project can be opened via visual studio or via eclipse.
+**ccore** as a part of pyclustering library is covered by unit-tests. Unit-tests of ccore (C++ implementation of some parts of pyclustering library) based on [google test framework](https://code.google.com/p/googletest/). The ccore project can be opened via visual studio.
 
 **Manually by makefile:**
 
