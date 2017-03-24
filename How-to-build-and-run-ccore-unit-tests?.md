@@ -15,14 +15,6 @@ $ cd pyclustering/ccore/
 $ make valgrind
 ```
 
-**Eclipse based project:**
-
-ccore can be opened via IDE eclipse that can be imported 'File' -> 'Import' -> 'Existing Project into Workspace' -> select folder 'ccore' -> 'Finish'.
-
-Set unit-test as an active build target: 'Click on the project' -> 'Build Configuration' -> 'Set Active' -> 'utdebug'.
-
-Now it can be built and executed.
-
 **Microsoft Visual Studio based project:**
 
-Unit-test project of ccore can be opened using file 'utcore.sln'. Now it can be built and executed.
+Unit-test project of **ccore** can be opened using file 'utcore.sln'. Now it can be built and executed.
