@@ -1,5 +1,5 @@
 ## Supported Operating Systems
-* Linux ([Link to Header](#Note));
+* Linux ([Link to Header](#note));
 * Windows (64-bit version);
 
 ## Prerequisites
