@@ -1,7 +1,9 @@
-Usually each algorithm consists of usage examples, almost each module has module (folder in simple words) with set of examples that is titled as 'examples'. Examples for module pyclustering.nnet are stored in:
+Usually each algorithm consists of usage examples, almost each module has module (folder in simple words) with set of examples that is titled as 'examples'.
 
-`cd pyclustering/nnet/examples/`
+**Clustering examples:** `pyclustering/cluster/examples`
 
-Each of them can run as follows:
+**Graph coloring examples:** `pyclustering/gcolor/examples`
 
-`python /pyclustering/nnet/examples/som_examples.py`
+**Oscillatory network examples:** `pyclustering/nnet/examples`
+
+![alt text](https://github.com/annoviko/pyclustering/blob/master/docs/img/example_cluster_place.png "Where are examples?")
