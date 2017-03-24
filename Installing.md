@@ -1,1 +1,20 @@
-TBD
+The simplest way to install pyclustering library:
+```bash
+$ pip3 install pyclustering
+```
+The library can be compiled and manually installed on linux machine wherever you want:
+
+```bash
+# compile CCORE library (core of the pyclustering library).
+$ cd pyclustering/ccore
+$ make ccore
+
+# return to parent folder of the pyclustering library
+cd ../
+
+# add current folder to python path
+PYTHONPATH=`pwd`
+export PYTHONPATH=${PYTHONPATH}
+```
+
+The library CCORE for 64-bit windows is distributed with pyclustering library so there is no need to re-built it. If you want to re-built CCORE library you can open CCORE Microsoft Visual Studio project (**ccore.sln** file) that is located in **ccore/** folder and compile it.
