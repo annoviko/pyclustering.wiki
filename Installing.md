@@ -3,7 +3,6 @@ The simplest way to install pyclustering library:
 $ pip3 install pyclustering
 ```
 The library can be compiled and manually installed on linux machine wherever you want:
-
 ```bash
 # compile CCORE library (core of the pyclustering library).
 $ cd pyclustering/ccore
