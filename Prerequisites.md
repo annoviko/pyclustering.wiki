@@ -1,5 +1,5 @@
 ## Supported Operating Systems
-* Linux ([64-bit version](#64-bit-issue));
+* Linux ([64-bit version](#note:-64-bit-issue));
 * Windows ([64-bit version](#note));
 
 ## Prerequisites
@@ -7,7 +7,7 @@
 * C/C++ compiler that support (C++ 14);
 * Python modules: **scipy**, **matplotlib**, **numpy**, **PIL**;
 
-## 64-bit issue
+## Note: 64-bit issue
 64-bit version is required for core library **ccore**, but it is possible to run vast of majority algorithms without the core using special flag in algorithm or model constructor, for example:
 ```python
 # Read sample for file 'path_sample'
