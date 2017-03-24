@@ -1,9 +1,9 @@
 ## Supported Operating Systems
 * Linux ([64-bit version](#note-64-bit-issue));
-* Windows ([64-bit version](#note));
+* Windows ([64-bit version](#note-64-bit-issue));
 
 ## Prerequisites
-* Python 3.4 or greater (64-bit version);
+* Python 3.4 or greater ([64-bit version](#note-64-bit-issue));
 * C/C++ compiler that support (C++ 14);
 * Python modules: **scipy**, **matplotlib**, **numpy**, **PIL**;
 
