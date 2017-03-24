@@ -4,6 +4,11 @@ $ pip3 install pyclustering
 ```
 The library can be compiled and manually installed on linux machine wherever you want:
 ```bash
+# get sources of the pyclustering library, for example, from repository
+$ mkdir pyclustering
+$ cd pyclustering/
+$ git clone https://github.com/annoviko/pyclustering.git .
+
 # compile CCORE library (core of the pyclustering library).
 $ cd pyclustering/ccore
 $ make ccore
