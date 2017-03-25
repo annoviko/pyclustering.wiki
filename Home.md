@@ -13,7 +13,7 @@ The core of the library **ccore** is implemented on C/C++ and used as a shared l
 * [Feature Proposal](https://github.com/annoviko/pyclustering/wiki/Feature-proposal);
 
 ## Contribution
-* Contribution Guidline;
+* [Contribution Guidline](https://github.com/annoviko/pyclustering/wiki/Contribution-Guidline);
 * [Development](https://github.com/annoviko/pyclustering/wiki/Development);
 
 ## Feedback
