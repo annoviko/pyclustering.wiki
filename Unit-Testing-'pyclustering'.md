@@ -1,6 +1,6 @@
-The project consists of unit-tests for pyclustering based on unittest (buildin python framework) and [unit-tests for ccore](https://github.com/annoviko/pyclustering/wiki/Unit-Testing-'ccore') (C++ implementation of pyclustering) based on google test. There is description how to execute pyclustering unit-tests.
+Unit-tests of **pyclustering** library tests python code and its interaction with the core of the library **ccore**. There is description how to execute **pyclustering** unit-tests.
 
-Unit-tests for pyclustering based on unittest can run:
+Unit-tests for **pyclustering** based on unittest can run:
 
 `python pyclustering/ut/__init__.py`
 
