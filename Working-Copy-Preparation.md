@@ -14,7 +14,7 @@ $ cd ccore/
 $ make ccore
 ```
 
-Here you will log example of **ccore** compilation:
+Log example of **ccore** compilation:
 ```bash
 andrei@linuxmachine:~/workspace/pyclustering/ccore$ make ccore
 make -f ccore.mk ccore
