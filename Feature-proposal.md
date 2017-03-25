@@ -1,4 +1,4 @@
-If you have an idea how to improve the library or if you want to see some clustering algorithm or oscillatory network model in the **pyclustering** library than do not hesitate and provide your proposal using 'Issue' of the project on github page, or you can write a message about it using following E-Mail: pyclustering@yandex.ru.
+If you have an idea how to improve the library or if you want to see some clustering algorithm or oscillatory network model in the **pyclustering** library than do not hesitate and provide your proposal using '[Issue](https://github.com/annoviko/pyclustering/issues)' of the project on github page, or you can write a message about it using following E-Mail: pyclustering@yandex.ru.
 
 Here you will find some recommendations related to feature proposal:
 1. In case of algorithm/model implementation, please, provide articles that are devoted to the topic.
