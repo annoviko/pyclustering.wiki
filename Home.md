@@ -17,4 +17,4 @@ The core of the library **ccore** is implemented on C/C++ and used as a shared l
 * Development;
 
 ## Feedback
-* [E-Mail](pyclustering@yandex.ru);
+* E-Mail: pyclustering@yandex.ru;
