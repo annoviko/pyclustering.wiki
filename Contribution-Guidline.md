@@ -7,3 +7,5 @@ There are a lot of ways how you can contribute to pyclustering, even without pro
 * [Report about bug](https://github.com/annoviko/pyclustering/wiki/Bug-Reporting) and weird behaviour of the library;
 * Write How-To articles about the library (usage examples);
 * Make pull requests with bug correction or feature proposal;
+
+If don not know how to start - you can ask by issue github ticket or by E-Mail: pyclustering@yandex.ru.
