@@ -9,7 +9,7 @@ The core of the library **ccore** is implemented on C/C++ and used as a shared l
 * [API Documentation](http://pythonhosted.org/pyclustering/);
 
 ## Support
-* Bug reporting;
+* [Bug reporting](https://github.com/annoviko/pyclustering/wiki/Bug-Reporting);
 * Feature proposal;
 
 ## Contribution
