@@ -17,5 +17,5 @@ $ make ccore_clean
 
 **Build core ('ccore.dll' library) using Visual Studio project for Windows**:
 1. Open folder **pyclustering/ccore**;
-2. Open MSVS project **ccore.sln**;
-3. Build **ccore** solution;
+2. Open MSVS solution **ccore.sln**;
+3. Choose **ccore** project and build it;
