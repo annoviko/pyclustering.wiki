@@ -8,3 +8,5 @@ Here you will find some recommendations about bug reporting:
 
 Bug reporting is very important for the **pyclustering** library, it helps to improve quality and make the library much better. **Any bug report is welcome!**
 
+E-mail message can be used as well to report bug: pyclustering@yandex.ru
+
