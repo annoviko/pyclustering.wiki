@@ -17,4 +17,9 @@ $ make valgrind
 
 **Microsoft Visual Studio based project:**
 
-Unit-test project of **ccore** can be opened using file 'utcore.sln'. Now it can be built and executed.
+Unit-test project of **ccore** can be opened using solution 'ccore.sln'.
+```
+$ ls pyclustering/ccore/ccore.sln
+```
+
+Chose 'core' project, built and run it (do not forget to set it as a StartUp project).
