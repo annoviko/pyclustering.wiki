@@ -12,8 +12,8 @@ Here simple rules related to development process:
 3. Each implemented feature, for example, algorithm, must have example and tests. For example, for each clustering algorithm (pyclustering/cluster) you can find examples (pyclustering/cluster/examples) and tests (pyclustering/cluster/tests);
 
 Here simple rules related to code:
-1. [Shake case](https://en.wikipedia.org/wiki/Snake_case) style is used in code of **pyclustering** and **ccore**;
-2. Enumerator members, const static variables are written in shake upper case, for example, ENUM_MEMBER_ONE, ENUM_MEMBER_TWO;
+1. [Snake case](https://en.wikipedia.org/wiki/Snake_case) style is used in code of **pyclustering** and **ccore**;
+2. Enumerator members, const static variables are written in snake upper case, for example, ENUM_MEMBER_ONE, ENUM_MEMBER_TWO;
 3. **ccore**: each class member should have prefix **m_**<name_class_member>;
 4. **ccore**: each function/method argument should have prefix **p_**<name_argument>;
 
