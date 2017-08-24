@@ -6,4 +6,15 @@ Here you will find useful pages related to development contribution:
 3. [Run unit-tests for pyclustering library](https://github.com/annoviko/pyclustering/wiki/Unit-Testing-PyClustering);
 4. [Build core of pyclustering library](https://github.com/annoviko/pyclustering/wiki/Core-of-the-PyClustering);
 
+Here simple rules related to development process:
+1. Development is ongoing on development branch (for example, now it is '0.7.dev'), not on 'master';
+2. Changes from '0.7.dev' are merged to 'master' when all tests are passed;
+3. Each implemented feature, for example, algorithm, must have example and tests. For example, for each clustering algorithm (pyclustering/cluster) you can find examples (pyclustering/cluster/examples) and tests (pyclustering/cluster/tests);
+
+Here simple rules related to code:
+1. [Shake case](https://en.wikipedia.org/wiki/Snake_case) style is used in code of **pyclustering** and **ccore**;
+2. Enumerator members, const static variables are written in shake upper case, for example, ENUM_MEMBER_ONE, ENUM_MEMBER_TWO;
+3. **ccore**: each class member should have prefix **m_**<name_class_member>;
+4. **ccore**: each function/method argument should have prefix **p_**<name_argument>;
+
 If you have any questions related to development issues do not hesitate to write a message using E-Mail: pyclustering@yandex.ru.
