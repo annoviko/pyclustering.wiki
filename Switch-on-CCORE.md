@@ -1,4 +1,4 @@
-Usage of pyclustering core 'CCORE library' ('ccore.so' for linux and 'ccore.dll' for windows) is set for each instance of algorithm or oscillatory network separately.
+Usage of pyclustering core 'CCORE library' ('ccore.so' for linux and 'ccore.dll' for windows) is set for each instance of algorithm or network separately.
 
 **There is no way to switch on 'CCORE' globally**, because some pyclustering objects do not have CCORE implementation.
 
