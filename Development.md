@@ -18,4 +18,4 @@ Here simple rules related to code:
 3. **ccore**: each class member should have prefix **m_**<name_class_member>;
 4. **ccore**: each function/method argument should have prefix **p_**<name_argument>;
 
-If you have any questions related to development issues do not hesitate to write a message using E-Mail: pyclustering@yandex.ru.
+If you have any questions related to development issues **do not hesitate** to write a message using E-Mail: pyclustering@yandex.ru.
