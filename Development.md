@@ -3,7 +3,7 @@ Thank that you are interested on contribution to **pyclustering** library by dev
 Here you will find useful pages related to development contribution:
 1. [Prepare working copy of the library](https://github.com/annoviko/pyclustering/wiki/Working-Copy-Preparation);
 2. [Run unit-tests for core of the library 'ccore'](https://github.com/annoviko/pyclustering/wiki/Unit-Testing-CCORE);
-3. [Run unit-tests for pyclustering library](https://github.com/annoviko/pyclustering/wiki/Unit-Testing-PyClustering);
+3. [Run unit and integration tests for pyclustering](https://github.com/annoviko/pyclustering/wiki/Testing-PyClustering);
 4. [Build core of pyclustering library](https://github.com/annoviko/pyclustering/wiki/Core-of-the-PyClustering);
 
 Here simple rules related to development process:
