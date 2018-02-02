@@ -27,4 +27,4 @@ $ make ccore_x86_clean
 2. Open MSVS solution **ccore.sln**;
 3. Choose **ccore** project;
 4. Specify configuration of library (x64 or x86).
-5. Build *ccore* library;
+5. Build **ccore** library;
