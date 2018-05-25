@@ -11,7 +11,9 @@ $ git clone https://github.com/annoviko/pyclustering.git
 3. Compile core of the library '**ccore**' (make sure that you have compiler that support C++ 14):
 ```bash
 $ cd ccore/
-$ make ccore
+$ make ccore_x64 # build 64-bit version
+# make ccore_x86 # build 32-bit version
+# make ccore     # build both versions
 ```
 
 Log example of **ccore** compilation:
