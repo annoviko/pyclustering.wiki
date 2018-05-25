@@ -6,7 +6,7 @@ $ mkdir pyclustering
 2. Clone sources from github repository:
 ```bash
 $ cd pyclustering/
-$ git clone https://github.com/annoviko/pyclustering.git
+$ git clone https://github.com/annoviko/pyclustering.git .
 ```
 3. Compile core of the library '**ccore**' (make sure that you have compiler that support C++ 14):
 ```bash
