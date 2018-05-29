@@ -40,7 +40,7 @@ $ python3 setup.py sdist
 $ twine upload dist/* -r testpypi
 ```
 
-10. If everything is ok then upload it to legacy:
+10. If everything is ok on test page then upload it to legacy:
 ```bash
 $ twine upload dist/* -r pypi
 ```
