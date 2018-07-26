@@ -1,15 +1,18 @@
+**Install from PyPI**
 The simplest way to install pyclustering library:
 ```bash
 $ pip3 install pyclustering
 ```
-The library can be compiled and manually installed on linux machine or windows:
+
+**Manual installation from repository**
+The library can be compiled and manually installed on linux machine or windows. First of clone repository:
 ```bash
 # get sources of the pyclustering library, for example, from repository
 $ mkdir pyclustering
 $ cd pyclustering/
 $ git clone https://github.com/annoviko/pyclustering.git .
 ```
-The core can be built for Linux using makefile and for Windows using Microsoft Visual Studio 2015 project. Make sure that your compiler support C++14.
+The core can be built for Linux using makefile and for Windows using Microsoft Visual Studio 2015 project. Make sure that your compiler support C++14. Following actions depends on your platform.
 
 **Build core ('ccore.so' library) using makefile for Linux (64-bit)**:
 ```bash
