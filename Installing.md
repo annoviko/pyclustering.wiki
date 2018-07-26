@@ -11,7 +11,9 @@ $ git clone https://github.com/annoviko/pyclustering.git .
 
 # compile CCORE library (core of the pyclustering library).
 $ cd pyclustering/ccore
-$ make ccore
+$ make ccore_x64 # compile for 64-bit platform
+# make ccore_x86 # compile for 32-bit platform
+# make ccore # compile for both versions - make sure you have got extension for g++ compiler to do that
 
 # return to parent folder of the pyclustering library
 cd ../
