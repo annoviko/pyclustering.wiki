@@ -26,12 +26,6 @@ $ cd pyclustering/ccore
 $ make ccore_x86
 ```
 
-To clean ccore target:
-```bash
-$ make ccore_x64_clean
-$ make ccore_x86_clean
-```
-
 **Build core ('ccore.dll' library) using Visual Studio project for Windows**:
 1. Open folder **pyclustering/ccore**;
 2. Open MSVS solution **ccore.sln**;
