@@ -2,26 +2,36 @@ The simplest way to install pyclustering library:
 ```bash
 $ pip3 install pyclustering
 ```
-The library can be compiled and manually installed on linux machine wherever you want:
+The library can be compiled and manually installed on linux machine or windows:
 ```bash
 # get sources of the pyclustering library, for example, from repository
 $ mkdir pyclustering
 $ cd pyclustering/
 $ git clone https://github.com/annoviko/pyclustering.git .
+```
+The core can be built for Linux using makefile and for Windows using Microsoft Visual Studio 2015 project. Make sure that your compiler support C++14.
 
-# compile CCORE library (core of the pyclustering library) for your platform 32-bit or 64-bit,
-# no need to  compile both.
+**Build core ('ccore.so' library) using makefile for Linux (64-bit)**:
+```bash
 $ cd pyclustering/ccore
-$ make ccore_x64 # compile for 64-bit platform (if it is your platform)
-$ make ccore_x86 # compile for 32-bit platform (if it is your platform)
-$ make ccore # compile for both versions - make sure you have got extension for g++ compiler to do that
-
-# return to parent folder of the pyclustering library
-cd ../
-
-# add current folder to python path
-PYTHONPATH=`pwd`
-export PYTHONPATH=${PYTHONPATH}
+$ make ccore_x64
 ```
 
-The library CCORE for 64-bit windows is distributed with pyclustering library so there is no need to re-built it. If you want to re-built CCORE library you can open CCORE Microsoft Visual Studio project (**ccore.sln** file) that is located in **ccore/** folder and compile it.
+**Build core ('ccore.so' library) using makefile for Linux (32-bit)**:
+```bash
+$ cd pyclustering/ccore
+$ make ccore_x86
+```
+
+To clean ccore target:
+```bash
+$ make ccore_x64_clean
+$ make ccore_x86_clean
+```
+
+**Build core ('ccore.dll' library) using Visual Studio project for Windows**:
+1. Open folder **pyclustering/ccore**;
+2. Open MSVS solution **ccore.sln**;
+3. Choose **ccore** project;
+4. Specify configuration of library (x64 or x86).
+5. Build **ccore** library;
