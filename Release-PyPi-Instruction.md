@@ -16,7 +16,10 @@ $ cp -r ../pyclustering/doxygen_docs docs/<library_version>
 $ git commit . -m "[docs] Upload documentation for library version <library_version>."
 $ git push
 ```
-5. Add core binaries to the library from cloud.
+5. Add core binaries to the library from cloud. For that step token is required that can be obtained by following HTTP GET request:
+```
+https://oauth.yandex.ru/authorize?response_type=token&client_id=ID_YANDEX_APPLICATION
+```
 6. Create pypi file description:
 ```bash
 $ touch ~/.pypirc
