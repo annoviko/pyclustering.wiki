@@ -2,7 +2,7 @@ Instruction to release pyclustering library to PyPi repository:
 1. Check version in setup.py and update it if it is required. 
 2. Check DOI link (README.rst, PKG-INFO.rst) and update it if it is required.
 3. Check description PKG-INFO.rst and update it if it is required.
-4. Generate doxygen documentation and deploy it to github pages. Make sure that is available in https://github.com/pyclustering/pyclustering.github.io.
+4. Generate doxygen documentation and deploy it to github pages.
 5. Add core binaries to the library from cloud.
 6. Create pypi file description:
 ```bash
