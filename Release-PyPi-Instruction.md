@@ -14,6 +14,7 @@ $ cd pyclustering-website
 $ git clone https://github.com/pyclustering/pyclustering.github.io.git .
 $ cp -r ../pyclustering/doxygen_docs docs/<library_version>
 $ git commit . -m "[docs] Upload documentation for library version <library_version>."
+$ git push
 ```
 5. Add core binaries to the library from cloud.
 6. Create pypi file description:
