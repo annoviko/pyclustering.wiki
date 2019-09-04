@@ -8,9 +8,10 @@ Here you will find useful pages related to development contribution:
 5. [Build core of pyclustering library](https://github.com/annoviko/pyclustering/wiki/Core-of-the-PyClustering);
 
 Here simple rules related to development process:
-1. Development is ongoing on development branch (for example, now it is '0.7.dev'), not on 'master';
-2. Changes from '0.7.dev' are merged to 'master' when all tests are passed;
-3. Each implemented feature, for example, algorithm, must have example and tests. For example, for each clustering algorithm (pyclustering/cluster) you can find examples (pyclustering/cluster/examples) and tests (pyclustering/cluster/tests);
+1. Development is ongoing on development branch (for example, now it is 'x.x.dev'), not on 'master';
+2. Commit description show be in line with document '[Commit Policy](https://github.com/annoviko/pyclustering/wiki/Commit-Policy)';
+3. Changes from 'x.x.dev' are merged to 'master' when all tests are passed;
+4. Each implemented feature, for example, algorithm, must have example and tests. For example, for each clustering algorithm (pyclustering/cluster) you can find examples (pyclustering/cluster/examples) and tests (pyclustering/cluster/tests);
 
 Here simple rules related to code:
 1. [Snake case](https://en.wikipedia.org/wiki/Snake_case) style is used in code of **pyclustering** and **ccore**;
