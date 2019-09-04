@@ -20,6 +20,13 @@ $ git push
 ```
 https://oauth.yandex.ru/authorize?response_type=token&client_id=ID_YANDEX_APPLICATION
 ```
+```bash
+$ python3 ci/cloud $CLOUD_TOKEN get_bin <release branch> windows x64
+$ python3 ci/cloud $CLOUD_TOKEN get_bin <release branch> windows x86
+$ python3 ci/cloud $CLOUD_TOKEN get_bin <release branch> macos x64
+$ python3 ci/cloud $CLOUD_TOKEN get_bin <release branch> linux x64
+$ python3 ci/cloud $CLOUD_TOKEN get_bin <release branch> linux x86
+```
 6. Create pypi file description:
 ```bash
 $ touch ~/.pypirc
