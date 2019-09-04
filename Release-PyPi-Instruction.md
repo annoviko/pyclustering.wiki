@@ -1,15 +1,16 @@
 Instruction to release pyclustering library to PyPi repository:
-1. Check version in setup.py and update it if it is required.
+1. Check version in setup.py and update it if it is required. 
 2. Check DOI link (README.rst, PKG-INFO.rst) and update it if it is required.
 3. Check description PKG-INFO.rst and update it if it is required.
-4. Add core binaries to the library from cloud.
-5. Create pypi file description:
+4. Generate doxygen documentation and deploy it to github pages. Make sure that is available in https://github.com/pyclustering/pyclustering.github.io.
+5. Add core binaries to the library from cloud.
+6. Create pypi file description:
 ```bash
 $ touch ~/.pypirc
 $ nano ~/.pypirc
 ```
 
-6. Add following description:
+7. Add following description:
 ```
 [distutils]
 index-servers=
@@ -26,21 +27,21 @@ repository = https://upload.pypi.org/legacy/
 username = <username>
 password = <password>
 ```
-7. Check setup file:
+8. Check setup file:
 ```bash
 $ python3 setup.py check -r -s
 ```
-8. Create distributive:
+9. Create distributive:
 ```bash
 $ python3 setup.py sdist
 ```
 
-9. Upload to test repository:
+10. Upload to test repository:
 ```bash
 $ twine upload dist/* -r testpypi
 ```
 
-10. If everything is ok on test page then upload it to legacy:
+11. If everything is ok on test page then upload it to legacy:
 ```bash
 $ twine upload dist/* -r pypi
 ```
