@@ -20,7 +20,7 @@ $ git push
 5. Update the link to the documentation in `README.rst` and `PKG-INFO.rst`.
 6. Create GitHub pyclustering release from the release branch sources (see step 1).
 7. Update DOI description of the release on [Zenodo](https://zenodo.org/search?page=1&size=20&q=conceptrecid:%221026158%22&sort=-version&all_versions=True).
-8. Update DOI link (`README.rst`, `PKG-INFO.rst`) and update it if it needed (Not relevant step anymore).
+8. Update DOI link (`README.rst`, `PKG-INFO.rst`) and update it if it needed (not relevant step anymore).
 9. Add core binaries to the library from cloud. For that step token is required that can be obtained by following HTTP GET request:
 ```
 https://oauth.yandex.ru/authorize?response_type=token&client_id=ID_YANDEX_APPLICATION
