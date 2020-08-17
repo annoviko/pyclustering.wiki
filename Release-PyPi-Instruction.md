@@ -59,17 +59,17 @@ password = <password>
 ```bash
 $ python3 setup.py check -r -s
 ```
-12. Create distributive:
+13. Create distributive:
 ```bash
 $ python3 setup.py sdist
 ```
 
-13. Upload to test repository:
+14. Upload to test repository:
 ```bash
 $ twine upload dist/* -r testpypi
 ```
 
-14. If everything is ok on test page then upload it to legacy:
+15. If everything is ok on test page then upload it to legacy:
 ```bash
 $ twine upload dist/* -r pypi
 ```
