@@ -1,8 +1,8 @@
 Instruction to release pyclustering library to PyPi repository:
 1. Create release branch using the following pattern `<version>`.`<year>`.`<year version>`.`<optional minor version>`.`rel`, for example, `0.9.1.rel` or `0.9.3.1.rel`.
-2. Check version in setup.py and update it if it is required. 
-3. Check DOI link (README.rst, PKG-INFO.rst) and update it if it is required.
-4. Check description PKG-INFO.rst and update it if it is required.
+2. Check version in `setup.py` and update it if it is required. 
+3. Check DOI link (`README.rst`, `PKG-INFO.rst`) and update it if it is required.
+4. Check description `PKG-INFO.rst` and update it if it is required.
 5. Generate doxygen documentation and deploy it to github pages.
 ```bash
 $ sudo apt-get install graphviz
