@@ -12,7 +12,7 @@ $ cd ../
 $ mkdir pyclustering-website
 $ cd pyclustering-website
 $ git clone https://github.com/pyclustering/pyclustering.github.io.git .
-$ cp -r ../pyclustering/doxygen_docs docs/<library_version>
+$ cp -r ../pyclustering/doxygen_python_docs docs/<library_version>
 $ git add docs/<library_version>/
 $ git commit . -m "[docs] Upload documentation for library version <library_version>."
 $ git push
