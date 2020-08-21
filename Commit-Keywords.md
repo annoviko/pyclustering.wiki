@@ -1,5 +1,5 @@
 ## Introduction
-**pyclustering** project provides keywords in order to control build system.
+**pyclustering** project provides commit keywords in order to control build systems.
 
 ## Keywords
 * `[no-build]` - prevent build systems from running.
